@@ -1,4 +1,7 @@
 String 1 
- String 2 
- String3 
+ HEAD 
+ 
 
+ String 2 update in feature-b 
+ String 3
+ feature-b
